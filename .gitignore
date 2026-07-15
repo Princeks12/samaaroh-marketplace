@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Production builds
+client/dist/
+
+# Local env files
+.env
+server/.env
+client/.env
+
+# Local DB logs
+server/data/fallback_db.json
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store
